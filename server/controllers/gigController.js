@@ -1,4 +1,4 @@
-make const Gig = require('../models/Gig');
+const Gig = require('../models/Gig');
 
 // @desc    Get all gigs
 // @route   GET /api/gigs
